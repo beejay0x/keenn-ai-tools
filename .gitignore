@@ -1,0 +1,4 @@
+*.png
+*.log
+tools/
+node_modules/

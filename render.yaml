@@ -1,0 +1,6 @@
+services:
+  - type: web
+    runtime: static
+    name: keenn-ai-tools
+    buildCommand: ""
+    staticPublishPath: ./public
